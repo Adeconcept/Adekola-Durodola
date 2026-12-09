@@ -6,7 +6,7 @@ I’m Adekola Durodola, a CompTIA Security+ certified practitioner with more tha
 
 ## Baseline
 
-I built Baseline for founders who want to run their first security review and know what to fix next. A founder can record a gap, give the follow-up an owner and a due date, then record what they checked after the fix. The app runs locally with Node.js and stores the workspace in SQLite. Codex helped with implementation and automated testing. [Source and local setup](https://github.com/Adeconcept/baseline-security)
+**Currently building and maintaining.** I’m designing and developing a local security workspace for founders. It guides a first-time user from a question about administrator access to an action with an owner, a due date, and a recorded recheck. [See the project and walkthrough](projects/baseline/README.md)
 
 ## Velora Secure Commerce
 
