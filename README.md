@@ -4,6 +4,10 @@ I’m Adekola Durodola, a CompTIA Security+ certified practitioner with more tha
 
 **Contact** · [LinkedIn](https://www.linkedin.com/in/dk12/) · [Personal website](https://adekoladurodola.com)
 
+## Baseline
+
+I built Baseline for founders who want to run their first security review and know what to fix next. A founder can record a gap, give the follow-up an owner and a due date, then record what they checked after the fix. The app runs locally with Node.js and stores the workspace in SQLite. Codex helped with implementation and automated testing. [Source and local setup](https://github.com/Adeconcept/baseline-security)
+
 ## Velora Secure Commerce
 
 Could one customer read another customer’s order? Could Operations establish who marked a disputed order as shipped? I set the requirements for a local Flask storefront with synthetic accounts, then tested those questions in Burp Suite, Firefox and SQLite. Codex helped me implement the controls, tests and CI workflow and prepare the documentation. [Project and local setup](https://github.com/Adeconcept/velora-appsec-devsecops)
