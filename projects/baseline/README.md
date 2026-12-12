@@ -18,4 +18,8 @@ I design the review workflow and build and test the local Node.js and SQLite app
 
 I also maintain a first-run test that creates a workspace, saves an action, restarts the app, and checks that the saved action appears in the export. It tests a promise that matters to a founder who runs Baseline on a laptop and comes back to it a week later.
 
+### Report a security issue
+
+Email [baseline@adekoladurodola.com](mailto:baseline@adekoladurodola.com) with the affected feature, version and impact. Keep passwords, recovery keys and customer records out of the report.
+
 [More of my security projects](../../README.md)
